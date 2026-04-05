@@ -1,0 +1,10 @@
+{
+    "saldo": 1.0,
+    "historico": [
+        {
+            "tipo": "entrada",
+            "valor": 1.0,
+            "descricao": "Sem descrição"
+        }
+    ]
+}
